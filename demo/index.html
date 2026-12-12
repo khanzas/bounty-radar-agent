@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounty Radar — ASI:One specialist demo</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #0e1420; color: #e8eef7; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .sub { color: #9db2cc; margin: 0 0 16px; }
+  .badge { display: inline-block; background: #3a2b00; color: #ffd166; border: 1px solid #ffd166;
+           border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; }
+  form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; background: #16202f;
+         border: 1px solid #263650; border-radius: 12px; padding: 16px; }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #9db2cc; }
+  input, select { background: #0e1420; color: #e8eef7; border: 1px solid #33496b;
+                  border-radius: 8px; padding: 8px 10px; font-size: 15px; }
+  button { background: #2fbf71; color: #04150b; border: 0; border-radius: 8px;
+           padding: 10px 18px; font-size: 15px; font-weight: 700; cursor: pointer; }
+  .card { background: #16202f; border: 1px solid #263650; border-radius: 12px;
+          padding: 14px 16px; margin-top: 12px; }
+  .card.alt { border-style: dashed; border-color: #ffd166; }
+  .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .title { font-weight: 700; font-size: 17px; }
+  .score { font-size: 22px; font-weight: 800; color: #2fbf71; white-space: nowrap; }
+  .meta, .break { color: #9db2cc; font-size: 13px; margin-top: 4px; }
+  .bar { height: 6px; background: #263650; border-radius: 3px; margin-top: 8px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: #2fbf71; }
+  #status { color: #9db2cc; margin-top: 14px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🎯 Bounty Radar</h1>
+  <p class="sub">An ASI:One specialist that scans bounty boards, filters what is worth
+     entering, and ranks it. <span class="badge">SIMULATED DATA</span></p>
+
+  <form id="criteria">
+    <label>Min pool (USD)
+      <input name="min_prize" type="number" value="50" min="0" step="5">
+    </label>
+    <label>Category
+      <select name="category">
+        <option value="">any</option><option>game</option><option>code</option>
+        <option>image</option><option>video</option><option>trading</option>
+        <option>writing</option><option>other</option>
+      </select>
+    </label>
+    <label>Max entries
+      <input name="max_submissions" type="number" value="1000" min="0" placeholder="any">
+    </label>
+    <label>Free entry only
+      <select name="free_only"><option value="1">yes</option><option value="0">fees ok</option></select>
+    </label>
+    <label>Top
+      <input name="limit" type="number" value="5" min="1" max="10">
+    </label>
+    <button type="submit">Scan board</button>
+  </form>
+
+  <p id="status"></p>
+  <div id="results"></div>
+</main>
+<script>
+const fmtHours = h => h < 24 ? Math.round(h) + "h left" : (h / 24).toFixed(1) + "d left";
+function card(b, alt) {
+  const bd = b.breakdown;
+  const fee = b.entry_fee ? "$" + b.entry_fee + " fee" : "free entry";
+  return `<div class="card${alt ? " alt" : ""}">
+    <div class="row"><span class="title">${alt ? "Alternate pick: " : ""}${b.title}</span>
+      <span class="score">${b.score}/100</span></div>
+    <div class="meta">$${b.reward_amount} pool · ${b.paid_places} paid places ·
+      ${b.submission_count.toLocaleString()} entries · ${fee} · ${fmtHours(bd.hours_left)} · ${b.category}</div>
+    <div class="break">prize ${bd.prize} · density ${bd.density} · urgency ${bd.urgency} · fee ${bd.fee}
+      ${alt ? "· misses your filter: " + b.failed.join("; ") : ""}</div>
+    <div class="bar"><i style="width:${b.score}%"></i></div>
+  </div>`;
+}
+async function scan() {
+  const q = new URLSearchParams(new FormData(document.getElementById("criteria")));
+  const t0 = performance.now();
+  const data = await (await fetch("/api/scan?" + q)).json();
+  const ms = Math.round(performance.now() - t0);
+  document.getElementById("status").textContent =
+    `Scanned ${data.scanned} bounties (simulated) · ${data.total_matches} match · ${ms} ms`;
+  document.getElementById("results").innerHTML =
+    (data.matches.length ? data.matches.map(b => card(b, false)).join("")
+                         : '<div class="card">No bounty matches every filter.</div>') +
+    (data.alternate ? card(data.alternate, true) : "");
+}
+document.getElementById("criteria").addEventListener("submit", e => { e.preventDefault(); scan(); });
+scan();
+</script>
+</body>
+</html>
