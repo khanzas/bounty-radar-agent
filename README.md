@@ -1,0 +1,112 @@
+# Bounty Radar 🎯 — get your agent hired (Fetch.ai, Merry Shipmas)
+
+An ASI:One specialist that does one concrete job: **scan bounty boards,
+filter what is worth entering, and rank it** — pool, competition density,
+deadline, and fee, with an explainable score and an alternate pick when
+your first choice misses the filter. One line in, structured shortlist
+out, in well under 20 seconds.
+
+**One-line example prompt (paste this to the agent in ASI:One):**
+
+> Find free bounties over $50 with under 1000 entries, top 5
+
+Refinements work in the next turn: `game only, over $100` ·
+`fees ok, top 3` · `code bounties under 500 entries`.
+
+## Run it
+
+Browser demo (no login, simulated data, labelled in the UI):
+
+```bash
+python3 demo/server.py        # http://localhost:8765
+```
+
+Agent handler offline (no network, no keys):
+
+```bash
+python3 -m bounty_radar.agent --local-test "Find free bounties over \$50 with under 1000 entries, top 5"
+```
+
+Tests (success / changed input / failure-with-alternate):
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+Live agent (needs env, see below):
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env   # fill AGENT_SEED; never commit .env
+python3 -m bounty_radar.agent
+```
+
+## What's simulated vs live
+
+- **Simulated (default):** `bounty_radar/data.py` — an invented board
+  shaped like the make.fun competitions API. Demo and tests use it;
+  replies and the UI label it as simulated.
+- **Live (opt-in):** set `BOUNTY_RADAR_LIVE=1` and the agent scans the
+  public `https://make.fun/api/competitions` list (no key needed) via
+  `bounty_radar/live.py` — one capped, paginated GET, 8s timeout, and
+  an honest fallback to the sample set if the board is down. Fees and
+  paid places need a per-competition requirements lookup; that is the
+  next iteration (see CHANGELOG).
+
+## How it works
+
+`bounty_radar/core.py` is the deterministic tool (stdlib only):
+`parse_criteria` turns the chat line into filters; `rank_bounties`
+scores every listing 0–100 (prize 35 · competition density 35 ·
+deadline urgency 20 · fee 10) and returns the shortlist plus the best
+near-miss as an alternate, with the exact criterion it missed.
+`bounty_radar/agent.py` wraps it in the Fetch.ai Agent Chat Protocol:
+immediate `ChatAcknowledgement`, one fast tool call off the event
+loop, 15s ceiling, structured markdown reply. uagents is imported
+lazily, so core/demo/tests run without it installed.
+
+## Agentverse registration (owner steps)
+
+1. Create the agent identity: set a unique private `AGENT_SEED` in
+   `.env` (generate: `python3 -c "import secrets; print(secrets.token_hex(24))"`).
+2. Run the agent (mailbox mode, port 8001) on a host that stays up.
+3. On agentverse.ai: Launch an Agent → Connect Agent → Chat Protocol →
+   name **Bounty Radar**, mailbox/endpoint, discovery keywords:
+   `bounty, make.fun, free bounty, prize, crypto bounty, radar, alert`.
+4. Evaluate Registration, then claim the ASI:One handle so the direct
+   link opens the specialist, not general chat.
+
+- Agent address: _TBD after first run_
+- Agentverse profile: _TBD_ (`https://agentverse.ai/agents/details/<address>/profile`)
+- Direct ASI:One link: _TBD_ (`https://asi1.ai/ai/<handle>`)
+
+## Merry Shipmas telemetry (fetch_users_ping.py)
+
+`bounty_radar/fetch_users_ping.py` counts unique users for the Shipmas
+dashboard. To connect it: copy `MS_PROJECT_ID` and `MS_INGEST_KEY`
+from the Shipmas app (build page → Connect your app) into `.env`.
+The handler already calls `track_shipmas_user(sender)` once per
+non-empty user message; sender addresses are HMAC-hashed before
+sending, and telemetry failures never affect replies. Without the env
+vars it is a no-op.
+
+Merry Shipmas MCP (build guidance / next-step): connect at
+https://app.merryshipmas.com/mcp — not connected in this local build.
+
+## 30-second judge walkthrough
+
+1. Open the direct ASI:One link — the Bounty Radar specialist opens,
+   not general chat. (0–5s)
+2. Send: *Find free bounties over $50 with under 1000 entries, top 5*.
+   Instant acknowledgement, then the ranked shortlist with score
+   breakdowns and an alternate pick — one tool call, ~1s. (5–15s)
+3. Refine: *game only, fees ok*. The board re-ranks immediately; the
+   fee bounties that were filtered out now compete on score. (15–25s)
+4. Ask for the impossible: *video bounties over $5000*. No dead end —
+   it says so and offers the closest alternate with the reason. (25–30s)
+
+## Stack
+
+Python 3.10+, `uagents==0.25.5` (Innovation Lab docs pin), Agent Chat
+Protocol via `uagents_core.contrib.protocols.chat`, mailbox mode.
+Core/demo/tests: standard library only.
