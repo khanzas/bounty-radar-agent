@@ -1,5 +1,13 @@
 # Changelog — visible iteration (Shipmas progress points)
 
+## 2026-12-13 — Shipmas telemetry connected
+- Ingest key stored in Secure Vault (`custom.merryshipmas-ingest`);
+  agent sends the users ping with a vault surrogate header swapped in
+  on the approved host — raw key never on disk or in process.
+- Sender HMAC-hashed with local salt; opaque stable `u_…` id,
+  fire-and-forget, never blocks replies. Mock-verified locally
+  (no fake user ping sent). Outside-user counting is now armed.
+
 ## 2026-12-13 — go-live on Agentverse + ASI:One
 - Agent claimed into owner Agentverse account (identity challenge +
   registration), handle `bounty-radar`, mailbox mode, manifest

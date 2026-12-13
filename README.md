@@ -90,12 +90,18 @@ lazily, so core/demo/tests run without it installed.
 ## Merry Shipmas telemetry (fetch_users_ping.py)
 
 `bounty_radar/fetch_users_ping.py` counts unique users for the Shipmas
-dashboard. To connect it: copy `MS_PROJECT_ID` and `MS_INGEST_KEY`
-from the Shipmas app (build page → Connect your app) into `.env`.
-The handler already calls `track_shipmas_user(sender)` once per
-non-empty user message; sender addresses are HMAC-hashed before
-sending, and telemetry failures never affect replies. Without the env
-vars it is a no-op.
+dashboard (POST `project_id`/`channel: fetch`/`hashed_person_id` to
+`app.merryshipmas.com/api/v1/public/users`, header `X-MS-Ingest-Key`).
+Connected 2026-12-13: the ingest key lives in the Muse Secure Vault
+(`custom.merryshipmas-ingest`) and reaches the request as a surrogate
+swapped in on the approved host — the raw key is never in this repo,
+`.env`, or the agent process. Sender addresses are HMAC-hashed with a
+local `MS_TELEMETRY_SALT` (`.env`, gitignored) before sending; the
+hashed id is opaque and stable per sender. Portable alternative: set
+`MS_INGEST_KEY` in `.env` (exact snippet recipe). The handler calls
+`track_shipmas_user(sender)` once per non-empty user message;
+fire-and-forget, 3s timeout, telemetry failures never affect replies.
+`MS_TELEMETRY=off` disables it.
 
 Merry Shipmas MCP (build guidance / next-step): connect at
 https://app.merryshipmas.com/mcp — not connected in this local build.
