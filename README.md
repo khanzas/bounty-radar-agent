@@ -38,8 +38,15 @@ Live agent (needs env, see below):
 ```bash
 pip install -r requirements.txt
 cp .env.example .env   # fill AGENT_SEED; never commit .env
-python3 -m bounty_radar.agent
+./run-agent.sh         # mailbox mode, survives terminal; idempotent
+# restart: kill $(cat .agent.pid); rm .agent.pid; ./run-agent.sh
+# logs: agent.log
 ```
+
+Live since 2026-12-13: mailbox mode on Agentverse, live make.fun scan
+on (`BOUNTY_RADAR_LIVE=1`, `status=open` board, honest fallback to the
+labelled sample set if the board is down). Verified end-to-end via
+mailbox: ack 2.2s, structured shortlist reply 4.7s.
 
 ## What's simulated vs live
 
@@ -76,9 +83,9 @@ lazily, so core/demo/tests run without it installed.
 4. Evaluate Registration, then claim the ASI:One handle so the direct
    link opens the specialist, not general chat.
 
-- Agent address: _TBD after first run_
-- Agentverse profile: _TBD_ (`https://agentverse.ai/agents/details/<address>/profile`)
-- Direct ASI:One link: _TBD_ (`https://asi1.ai/ai/<handle>`)
+- Agent address: `agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt`
+- Agentverse profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+- Direct ASI:One link: https://asi1.ai/ai/bounty-radar
 
 ## Merry Shipmas telemetry (fetch_users_ping.py)
 

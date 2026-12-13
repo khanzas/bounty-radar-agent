@@ -128,8 +128,28 @@ def _load_env_file() -> None:
     load_dotenv()
 
 
+def _trust_proxy_env() -> None:
+    """Behind an egress proxy, aiohttp must read HTTPS_PROXY (trust_env)
+    or mailbox TLS fails with WRONG_VERSION_NUMBER. No-op without proxy."""
+    if not (os.getenv("HTTPS_PROXY") or os.getenv("https_proxy")):
+        return
+    try:
+        import aiohttp
+    except ImportError:
+        return
+    orig = aiohttp.ClientSession
+
+    class _Session(orig):
+        def __init__(self, *args, **kwargs):
+            kwargs.setdefault("trust_env", True)
+            super().__init__(*args, **kwargs)
+
+    aiohttp.ClientSession = _Session
+
+
 def main() -> None:
     _load_env_file()
+    _trust_proxy_env()
     parser = argparse.ArgumentParser(description="Bounty Radar ASI:One agent")
     parser.add_argument("--local-test", metavar="PROMPT",
                         help="run one query offline and print the reply")

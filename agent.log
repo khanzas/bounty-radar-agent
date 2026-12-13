@@ -1,0 +1,21 @@
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:142: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1213 15:23:15.933271    2638 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+ERROR:    [dispenser]: Failed to deliver message to agent1qgr2j67qqe688s6rpj2xdf9smllg0fv4jxkkpmxd82cyp73q5rd2jh8epyq @ ['https://agentverse.ai/v2/agents/mailbox/submit']: ['404: Target agent not found']
+ERROR:    [dispenser]: Failed to deliver message to agent1qgr2j67qqe688s6rpj2xdf9smllg0fv4jxkkpmxd82cyp73q5rd2jh8epyq @ ['https://agentverse.ai/v2/agents/mailbox/submit']: ['404: Target agent not found']
