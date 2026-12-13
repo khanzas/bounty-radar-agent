@@ -85,7 +85,7 @@ lazily, so core/demo/tests run without it installed.
 
 - Agent address: `agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt`
 - Agentverse profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
-- Direct ASI:One link: https://asi1.ai/ai/bounty-radar
+- Direct ASI:One link: https://asi1.ai/ai/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
 
 ## Merry Shipmas telemetry (fetch_users_ping.py)
 
