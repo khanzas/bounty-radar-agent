@@ -115,7 +115,21 @@ def create_agent():
     return agent
 
 
+def _load_env_file() -> None:
+    """Load .env if python-dotenv is installed (README's cp .env step).
+
+    Without this, AGENT_SEED / BOUNTY_RADAR_LIVE / MS_* set in .env are
+    silently ignored and create_agent() fails on an empty seed.
+    """
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        return
+    load_dotenv()
+
+
 def main() -> None:
+    _load_env_file()
     parser = argparse.ArgumentParser(description="Bounty Radar ASI:One agent")
     parser.add_argument("--local-test", metavar="PROMPT",
                         help="run one query offline and print the reply")

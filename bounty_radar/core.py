@@ -108,7 +108,12 @@ def score_bounty(bounty: dict, now: datetime) -> tuple[float, dict]:
     else:
         urgency_pts = 8.0
 
-    fee_pts = 10.0 if fee == 0 else max(0.0, 10.0 - fee * 4.0)
+    # entry_fee=None means the live board did not publish it: unknown is
+    # not free, so it earns neutral points, never the full free bonus.
+    if bounty.get("entry_fee") is None:
+        fee_pts = 5.0
+    else:
+        fee_pts = 10.0 if fee == 0 else max(0.0, 10.0 - fee * 4.0)
 
     breakdown = {
         "prize": round(prize_pts, 1),
@@ -187,7 +192,12 @@ def format_reply(result: dict, *, simulated: bool) -> str:
     if result["matches"]:
         for i, s in enumerate(result["matches"], 1):
             b, bd = s.bounty, s.breakdown
-            fee = "free" if not b.get("entry_fee") else f"${b['entry_fee']:g} fee"
+            if b.get("entry_fee") is None:
+                fee = "fee unverified (board does not publish it — check before entering)"
+            elif not b.get("entry_fee"):
+                fee = "free"
+            else:
+                fee = f"${b['entry_fee']:g} fee"
             lines.append(
                 f"{i}. **{b['title']}** — ${b['reward_amount']:g} pool, "
                 f"{b['paid_places']} paid places, {b['submission_count']} entries, "
