@@ -6,12 +6,24 @@ deadline, and fee, with an explainable score and an alternate pick when
 your first choice misses the filter. One line in, structured shortlist
 out, in well under 20 seconds.
 
-**One-line example prompt (paste this to the agent in ASI:One):**
+**Starter prompts (also set on the Agentverse profile):**
 
+> I'm a Python dev with 5 hrs/week, find bounties under 2 weeks
+>
 > Find free bounties over $50 with under 1000 entries, top 5
+>
+> I'm a game dev with one weekend — game bounties over $100 closing in the next 2 weeks
+>
+> Highest expected value this week, fees ok, top 5
+>
+> Show me a sample ranked list
 
 Refinements work in the next turn: `game only, over $100` ·
 `fees ok, top 3` · `code bounties under 500 entries`.
+
+**Real sample output:** [SAMPLE.md](SAMPLE.md) — generated from the
+live board, every prize/deadline/source link verifiable. Saying `hi`
+or `sample` to the agent returns the starters + output format.
 
 ## Run it
 
@@ -40,6 +52,8 @@ pip install -r requirements.txt
 cp .env.example .env   # fill AGENT_SEED; never commit .env
 ./run-agent.sh         # mailbox mode, survives terminal; idempotent
 # restart: kill $(cat .agent.pid); rm .agent.pid; ./run-agent.sh
+setsid nohup ./watchdog.sh >> watchdog.log 2>&1 < /dev/null &  # healthcheck every 30s: pid + port + mailbox-failure tail; restart on 2 consecutive failures (no systemd user bus on this VM)
+./healthcheck.sh   # exit 0 = reachable, 1 = restart needed
 # logs: agent.log
 ```
 

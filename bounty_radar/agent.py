@@ -18,17 +18,31 @@ import time
 from datetime import datetime, timezone
 from uuid import uuid4
 
-from .core import format_reply, parse_criteria, rank_bounties
+from .core import STARTER_PROMPTS, format_reply, greeting_reply, parse_criteria, rank_bounties
 from .data import sample_bounties
 from .live import fetch_live_bounties, live_enabled
 
 LOGGER = logging.getLogger("bounty_radar.agent")
-EXAMPLE_PROMPT = "Find free bounties over $50 with under 1000 entries, top 5"
+EXAMPLE_PROMPT = STARTER_PROMPTS[1]
+
+_GREETINGS = (
+    "hi", "hello", "hey", "help", "start", "sample", "example",
+    "what can you do", "what do you do", "tell me what you were created to do",
+    "who are you", "show me a sample",
+)
+
+
+def _is_greeting(text: str) -> bool:
+    t = (text or "").strip().lower().rstrip("!.?")
+    return t in _GREETINGS or t.startswith(("show me a sample", "what can you do"))
 
 
 def handle_query(user_text: str) -> str:
     """One-line prompt -> ranked shortlist + alternate. Offline-safe."""
     started = time.perf_counter()
+    if _is_greeting(user_text):
+        latency_ms = int((time.perf_counter() - started) * 1000)
+        return greeting_reply() + f"\n`status: completed | latency: {latency_ms} ms`"
     criteria = parse_criteria(user_text)
     simulated = not live_enabled()
     if simulated:

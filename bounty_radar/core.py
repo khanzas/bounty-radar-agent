@@ -13,6 +13,17 @@ from datetime import datetime, timezone
 
 CATEGORIES = ("game", "code", "image", "video", "trading", "writing", "other")
 
+# Concrete first messages (v2, answering tester feedback that the ASI:One
+# page only offered "Tell me what you were created to do"). These are also
+# set as Agentverse starter_prompts and listed in the README.
+STARTER_PROMPTS = (
+    "I'm a Python dev with 5 hrs/week, find bounties under 2 weeks",
+    "Find free bounties over $50 with under 1000 entries, top 5",
+    "I'm a game dev with one weekend — game bounties over $100 closing in the next 2 weeks",
+    "Highest expected value this week, fees ok, top 5",
+    "Show me a sample ranked list",
+)
+
 
 @dataclass
 class Criteria:
@@ -20,6 +31,7 @@ class Criteria:
     free_only: bool = True         # entry fee must be zero
     category: str | None = None    # one of CATEGORIES, or None for any
     max_submissions: int | None = None  # competition ceiling
+    max_days: float | None = None  # deadline must fall within this many days
     limit: int = 5                 # shortlist size
 
 
@@ -55,8 +67,21 @@ def parse_criteria(text: str) -> Criteria:
         if re.search(rf"\b{cat}s?\b", t):
             c.category = cat
             break
+    if c.category is None and re.search(
+        r"\b(python|javascript|typescript|rust|golang|developer|dev|programming|coding)\b", t
+    ):
+        c.category = "code"
 
-    m = re.search(r"(?:under|below|max|less than)\s+(\d+)\s*(?:entries|submissions|entrants)?", t)
+    # "under 2 weeks" is a deadline window, not an entry cap.
+    m = re.search(r"(?:under|within|next|closing in(?: the next)?)\s+(\d+(?:\.\d+)?)\s*(weeks?|days?)", t)
+    if m:
+        c.max_days = float(m.group(1)) * (7.0 if m.group(2).startswith("week") else 1.0)
+
+    m = re.search(
+        r"(?:under|below|max|less than)\s+(\d+)\s*(?:entries|submissions|entrants)?"
+        r"(?!\s*(?:weeks?|days?|hours?|hrs?)\b)",
+        t,
+    )
     if m:
         c.max_submissions = int(m.group(1))
 
@@ -138,6 +163,8 @@ def _failures(bounty: dict, c: Criteria, now: datetime) -> list:
         failed.append(f"category is {bounty.get('category')}, not {c.category}")
     if c.max_submissions is not None and int(bounty.get("submission_count", 0)) > c.max_submissions:
         failed.append(f"{bounty['submission_count']} entries over your {c.max_submissions} cap")
+    if c.max_days is not None and _hours_left(bounty, now) > c.max_days * 24:
+        failed.append(f"closes in over {c.max_days:g} days")
     return failed
 
 
@@ -186,6 +213,8 @@ def format_reply(result: dict, *, simulated: bool) -> str:
         crit.append(c.category)
     if c.max_submissions:
         crit.append(f"≤ {c.max_submissions} entries")
+    if c.max_days:
+        crit.append(f"closes ≤ {c.max_days:g}d")
     lines.append(f"Scanned {result['scanned']} bounties · filter: {', '.join(crit)}")
     lines.append("")
 
@@ -205,8 +234,14 @@ def format_reply(result: dict, *, simulated: bool) -> str:
             )
             lines.append(
                 f"   score {s.score}/100 (prize {bd['prize']} · density {bd['density']} · "
-                f"urgency {bd['urgency']} · fee {bd['fee']}) — {b['slug']}"
+                f"urgency {bd['urgency']} · fee {bd['fee']})"
             )
+            if b.get("slug"):
+                deadline = str(b.get("deadline", ""))[:10]
+                lines.append(
+                    f"   source: https://make.fun/bounty/{b['slug']}"
+                    + (f" · deadline {deadline}" if deadline else "")
+                )
     else:
         lines.append("No bounty matches every filter right now.")
 
@@ -225,3 +260,26 @@ def format_reply(result: dict, *, simulated: bool) -> str:
     if simulated:
         lines.append("`data: simulated sample set — live board scan not enabled in this build`")
     return "\n".join(lines)
+
+
+def greeting_reply() -> str:
+    """First-contact reply: what to type + the exact output shape.
+
+    Answering v1 tester feedback: no usable starter and no sample
+    ranked list to verify prizes/deadlines/source links against.
+    """
+    starters = "\n".join(f"- {p}" for p in STARTER_PROMPTS)
+    return (
+        "### Bounty Radar 🎯\n\n"
+        "I scan the live make.fun board and rank open bounties by prize, "
+        "competition density, deadline and fee — explainable score, "
+        "alternate pick, source link on every row.\n\n"
+        "**Try one of these:**\n"
+        f"{starters}\n\n"
+        "**Sample output format** (live numbers come from your query):\n"
+        "1. **Make the best fishing game** — $100 pool, 50 paid places, "
+        "12345 entries, fee unverified, 1.2d left\n"
+        "   score 61.4/100 (prize 23.3 · density 8.1 · urgency 20.0 · fee 5.0)\n"
+        "   source: https://make.fun/bounty/best-fishing-game-20261213-1200 · deadline 2026-12-14\n\n"
+        "Full real sample: https://github.com/khanzas/bounty-radar-agent/blob/main/SAMPLE.md"
+    )

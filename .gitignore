@@ -6,3 +6,5 @@ __pycache__/
 
 .agent.pid
 agent.log
+.watchdog.pid
+watchdog.log

@@ -1,5 +1,19 @@
 # Changelog — visible iteration (Shipmas progress points)
 
+## 2026-12-14 — v2, answering tester feedback (@alen, @danvers)
+- @alen: "only starter is 'Tell me what you were created to do', no
+  sample ranked list to verify prizes/deadlines/links." Fixed: five
+  concrete starter prompts on the Agentverse profile + README, a
+  greeting/sample reply with starters and output format, and
+  SAMPLE.md generated from the real live board with source links and
+  deadlines on every row (also added to every shortlist reply).
+- Deadline-window parsing: "Python dev, 5 hrs/week, under 2 weeks"
+  now means code bounties closing within 14 days, not a 2-entry cap.
+- @danvers: "it not working" (agent process alive, mailbox dead).
+  Fixed: healthcheck.sh (pid + port + mailbox-failure log tail) and
+  watchdog restart after 2 consecutive failures, not just on death.
+- Tests 19/19 (6 new v2 tests).
+
 ## 2026-12-13 — Shipmas telemetry connected
 - Ingest key stored in Secure Vault (`custom.merryshipmas-ingest`);
   agent sends the users ping with a vault surrogate header swapped in
