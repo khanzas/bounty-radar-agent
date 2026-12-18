@@ -1,0 +1,22 @@
+2026-12-16T05:24:50Z unhealthy (fails=2 pid_alive=1), restarting
+started pid 2041
+2026-12-16T20:04:22Z unhealthy (fails=2 pid_alive=0), restarting
+started pid 1937
+2026-12-16T20:04:43Z unhealthy (fails=1 pid_alive=0), restarting
+started pid 1988
+2026-12-16T20:05:12Z unhealthy (fails=1 pid_alive=0), restarting
+started pid 2075
+2026-12-16T20:05:33Z unhealthy (fails=1 pid_alive=0), restarting
+started pid 2130
+2026-12-16T22:03:43Z unhealthy (fails=1 pid_alive=0), restarting
+started pid 1794
+2026-12-16T22:03:58Z unhealthy (fails=1 pid_alive=0), restarting
+started pid 1887
+2026-12-17T06:04:08Z unhealthy (fails=2 pid_alive=0), restarting
+started pid 1898
+2026-12-17T06:04:17Z unhealthy (fails=1 pid_alive=0), restarting
+started pid 1943
+2026-12-18T08:04:15Z unhealthy (fails=2 pid_alive=0), restarting
+started pid 1929
+2026-12-18T08:04:25Z unhealthy (fails=1 pid_alive=0), restarting
+started pid 1988
