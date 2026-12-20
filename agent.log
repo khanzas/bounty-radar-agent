@@ -4317,3 +4317,606 @@ INFO:     [uagents.registration]: Registration on Almanac API successful
 WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
 WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
 WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 16:44:12.618431    1729 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 16:55:47.760529    1740 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0), [Errno 111] Connect call failed ('198.19.0.1', 3128)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 17:02:26.300494    1829 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 17:12:06.509620    1770 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 17:23:58.545145    1756 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host agentverse.ai:443 ssl:default [None]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 17:37:26.460721    1796 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 18:03:47.151315    1796 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 20:03:40.108309    1743 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1218 22:03:41.517523    1800 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 00:03:41.938771    1742 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 02:03:50.305922    1808 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 02:22:36.945577    1810 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 04:03:36.813790    1779 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 05:22:22.917289    1764 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host agentverse.ai:443 ssl:default [None]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 06:03:52.152063    1801 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 08:03:45.180660    1752 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 09:22:20.867844    1731 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 10:03:43.937233    1805 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 11:22:09.247661    1732 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 12:03:41.675676    1773 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 14:03:39.004470    1761 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 15:23:30.475884    1892 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 16:03:38.334137    1762 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 16:09:32.350582    1794 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 17:15:48.177803    1828 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 17:24:19.889213    1833 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 18:03:30.680683    1725 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 20:03:48.525025    1810 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1219 22:03:52.497302    1787 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 00:03:38.799093    1749 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host agentverse.ai:443 ssl:default [None]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 01:59:00.332754    1798 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
