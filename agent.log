@@ -4920,3 +4920,1089 @@ INFO:     [uagents.registration]: Registration on Almanac API successful
 WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
 WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
 WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 02:22:31.129726    1788 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 04:03:45.057714    1784 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 05:22:32.515768    1771 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 06:03:56.280940    1788 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 08:02:01.387604    1785 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+E1220 08:02:04.352784    1821 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+INFO:     [bounty-radar]: Agent registration status updated to active
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-12' coro=<TCPConnector._resolve_host_with_throttle() done, defined at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py:1212> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at /usr/lib/python3.12/asyncio/futures.py:387, Task.task_wakeup()]> cb=[set.discard(), shield.<locals>._inner_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:905]>
+INFO:     [bounty-radar]: Shutting down agent...
+ERROR:    [bounty-radar]: Error during shutdown: no running event loop
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1302, in run_async
+    await asyncio.gather(*tasks, return_exceptions=True)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1308, in run_async
+    await asyncio.wait_for(
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/timeouts.py", line 145, in timeout
+    loop = events.get_running_loop()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no running event loop
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1316: RuntimeWarning: coroutine 'Agent._shutdown' was never awaited
+  self._logger.exception(f"Error during shutdown: {ex}")
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+Exception ignored in: <coroutine object Agent.run_async at 0x7a8b2a6aeac0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1326, in run_async
+    task.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-6' coro=<Agent.run_startup_tasks() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1249> wait_for=<Future finished result=(URL('http://h...s-proxy:3128'), BasicAuth(log...ding='latin1'))> cb=[Agent.setup.<locals>.<lambda>() at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1228]>
+ERROR:asyncio:Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<Agent.start_server() done, defined at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1275> exception=SystemExit(3)>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 182, in startup
+    server = await loop.create_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1572, in create_server
+    raise OSError(err.errno, msg) from None
+OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py", line 182, in <module>
+    main()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py", line 178, in main
+    agent.run()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1340, in run
+    self._loop.run_until_complete(self.run_async())
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 674, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 641, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1987, in _run_once
+    handle._run()
+  File "/usr/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1284, in start_server
+    await self._server.serve()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/asgi.py", line 198, in serve
+    await self._server.serve()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 90, in serve
+    await self._serve(sockets)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 105, in _serve
+    await self.startup(sockets=sockets)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 192, in startup
+    sys.exit(STARTUP_FAILURE)
+SystemExit: 3
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-1' coro=<Agent.publish_manifest() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1077> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Agent.publish_manifest at 0x7a8b282e0bf0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1077, in publish_manifest
+    async with (
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1727, in __aexit__
+    await self.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1593, in close
+    await self._connector.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1083, in close
+    await super().close(abort_ssl=abort_ssl or self._ssl_shutdown_timeout == 0)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 497, in close
+    if not (waiters := self._close(abort_ssl=abort_ssl)):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1067, in _close
+    t.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+ERROR:asyncio:Unclosed client session
+client_session: <__main__._trust_proxy_env.<locals>._Session object at 0x7a8b28332b10>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-10' coro=<MailboxClient._check_mailbox_loop() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/mailbox.py:224> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at /usr/lib/python3.12/asyncio/futures.py:387, Task.task_wakeup()]>>
+Exception ignored in: <coroutine object MailboxClient._check_mailbox_loop at 0x7a8b2a37e5c0>
+RuntimeError: coroutine ignored GeneratorExit
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Agent._schedule_registration() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:860> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]>>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task cancelling name='Task-4' coro=<Dispenser.run() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/communication.py:85> wait_for=<Future cancelled>>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-5' coro=<Agent._process_message_queue() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1502> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 93, in almanac_api_post
+    async with session.post(
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 150, in register
+    success = await almanac_api_post(
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 90, in almanac_api_post
+    async with aiohttp.ClientSession() as session:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1727, in __aexit__
+    await self.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1593, in close
+    await self._connector.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1083, in close
+    await super().close(abort_ssl=abort_ssl or self._ssl_shutdown_timeout == 0)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 497, in close
+    if not (waiters := self._close(abort_ssl=abort_ssl)):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1067, in _close
+    t.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1160, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 999, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 706, in format
+    s = self.formatMessage(record)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/logging.py", line 56, in formatMessage
+    recordcopy = copy(record)
+                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/copy.py", line 87, in copy
+    rv = reductor(4)
+         ^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 163, in register
+    self._logger.warning(
+Message: 'Registration on Almanac API failed: Event loop is closed'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 860, in _schedule_registration
+    await self.register()
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1160, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 999, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 706, in format
+    s = self.formatMessage(record)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/logging.py", line 56, in formatMessage
+    recordcopy = copy(record)
+                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/copy.py", line 87, in copy
+    rv = reductor(4)
+         ^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 877, in _schedule_registration
+    self._logger.info("Stopping registration loop.")
+Message: 'Stopping registration loop.'
+Arguments: ()
+Exception ignored in: <coroutine object Agent._process_message_queue at 0x7a8b282e18b0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1502, in _process_message_queue
+  File "/usr/lib/python3.12/asyncio/queues.py", line 160, in get
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+RuntimeError: Event loop is closed
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task cancelling name='Task-13' coro=<TCPConnector._resolve_host_with_throttle() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py:1233> wait_for=<Future cancelled> cb=[set.discard(), shield.<locals>._inner_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:905]>
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 08:02:29.799959    1932 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+INFO:     [bounty-radar]: Shutting down agent...
+ERROR:    [bounty-radar]: Error during shutdown: no running event loop
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1302, in run_async
+    await asyncio.gather(*tasks, return_exceptions=True)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1308, in run_async
+    await asyncio.wait_for(
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/timeouts.py", line 145, in timeout
+    loop = events.get_running_loop()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no running event loop
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1316: RuntimeWarning: coroutine 'Agent._shutdown' was never awaited
+  self._logger.exception(f"Error during shutdown: {ex}")
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+Exception ignored in: <coroutine object Agent.run_async at 0x77b1fbd7aac0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1326, in run_async
+    task.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+ERROR:asyncio:Unclosed client session
+client_session: <__main__._trust_proxy_env.<locals>._Session object at 0x77b1fbaefbf0>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-6' coro=<Agent.run_startup_tasks() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1249> wait_for=<Future finished result=(URL('http://h...s-proxy:3128'), BasicAuth(log...ding='latin1'))> cb=[Agent.setup.<locals>.<lambda>() at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1228]>
+ERROR:asyncio:Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<Agent.start_server() done, defined at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1275> exception=SystemExit(3)>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 182, in startup
+    server = await loop.create_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1572, in create_server
+    raise OSError(err.errno, msg) from None
+OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py", line 182, in <module>
+    main()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py", line 178, in main
+    agent.run()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1340, in run
+    self._loop.run_until_complete(self.run_async())
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 674, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 641, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1987, in _run_once
+    handle._run()
+  File "/usr/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1284, in start_server
+    await self._server.serve()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/asgi.py", line 198, in serve
+    await self._server.serve()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 90, in serve
+    await self._serve(sockets)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 105, in _serve
+    await self.startup(sockets=sockets)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 192, in startup
+    sys.exit(STARTUP_FAILURE)
+SystemExit: 3
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-1' coro=<Agent.publish_manifest() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1077> wait_for=<Future finished result=(URL('http://h...s-proxy:3128'), BasicAuth(log...ding='latin1'))>>
+Exception ignored in: <coroutine object Agent.publish_manifest at 0x77b1fb9b4bf0>
+RuntimeError: coroutine ignored GeneratorExit
+ERROR:asyncio:Unclosed client session
+client_session: <__main__._trust_proxy_env.<locals>._Session object at 0x77b1db712ba0>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-10' coro=<MailboxClient._check_mailbox_loop() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/mailbox.py:224> wait_for=<Future finished result=(URL('http://h...s-proxy:3128'), BasicAuth(log...ding='latin1'))>>
+Exception ignored in: <coroutine object MailboxClient._check_mailbox_loop at 0x77b1fbb025c0>
+RuntimeError: coroutine ignored GeneratorExit
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Agent._schedule_registration() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:860> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]>>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<Dispenser.run() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/communication.py:85> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task cancelling name='Task-5' coro=<Agent._process_message_queue() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1502> wait_for=<Future cancelled>>
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 93, in almanac_api_post
+    async with session.post(
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 150, in register
+    success = await almanac_api_post(
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 90, in almanac_api_post
+    async with aiohttp.ClientSession() as session:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1727, in __aexit__
+    await self.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1593, in close
+    await self._connector.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1083, in close
+    await super().close(abort_ssl=abort_ssl or self._ssl_shutdown_timeout == 0)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 497, in close
+    if not (waiters := self._close(abort_ssl=abort_ssl)):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1067, in _close
+    t.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1160, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 999, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 706, in format
+    s = self.formatMessage(record)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/logging.py", line 56, in formatMessage
+    recordcopy = copy(record)
+                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/copy.py", line 87, in copy
+    rv = reductor(4)
+         ^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 163, in register
+    self._logger.warning(
+Message: 'Registration on Almanac API failed: Event loop is closed'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 860, in _schedule_registration
+    await self.register()
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1160, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 999, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 706, in format
+    s = self.formatMessage(record)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/logging.py", line 56, in formatMessage
+    recordcopy = copy(record)
+                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/copy.py", line 87, in copy
+    rv = reductor(4)
+         ^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 877, in _schedule_registration
+    self._logger.info("Stopping registration loop.")
+Message: 'Stopping registration loop.'
+Arguments: ()
+Exception ignored in: <coroutine object Dispenser.run at 0x77b1fb9b59c0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/communication.py", line 85, in run
+  File "/usr/lib/python3.12/asyncio/queues.py", line 160, in get
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+RuntimeError: Event loop is closed
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task cancelling name='Task-12' coro=<TCPConnector._resolve_host_with_throttle() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py:1233> wait_for=<Future cancelled> cb=[set.discard(), shield.<locals>._inner_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:905]>
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 08:02:34.322546    1969 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-12' coro=<TCPConnector._resolve_host_with_throttle() done, defined at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py:1212> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at /usr/lib/python3.12/asyncio/futures.py:387, Task.task_wakeup()]> cb=[set.discard(), shield.<locals>._inner_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:905]>
+INFO:     [bounty-radar]: Shutting down agent...
+ERROR:    [bounty-radar]: Error during shutdown: no running event loop
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1302, in run_async
+    await asyncio.gather(*tasks, return_exceptions=True)
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1308, in run_async
+    await asyncio.wait_for(
+  File "/usr/lib/python3.12/asyncio/tasks.py", line 519, in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/timeouts.py", line 145, in timeout
+    loop = events.get_running_loop()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no running event loop
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1316: RuntimeWarning: coroutine 'Agent._shutdown' was never awaited
+  self._logger.exception(f"Error during shutdown: {ex}")
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+Exception ignored in: <coroutine object Agent.run_async at 0x75f6f6ab2ac0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1326, in run_async
+    task.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+ERROR:asyncio:Unclosed client session
+client_session: <__main__._trust_proxy_env.<locals>._Session object at 0x75f6f66d11f0>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-6' coro=<Agent.run_startup_tasks() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1249> wait_for=<Future finished result=(URL('http://h...s-proxy:3128'), BasicAuth(log...ding='latin1'))> cb=[Agent.setup.<locals>.<lambda>() at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1228]>
+ERROR:asyncio:Task exception was never retrieved
+future: <Task finished name='Task-7' coro=<Agent.start_server() done, defined at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1275> exception=SystemExit(3)>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 182, in startup
+    server = await loop.create_server(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1572, in create_server
+    raise OSError(err.errno, msg) from None
+OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py", line 182, in <module>
+    main()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py", line 178, in main
+    agent.run()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1340, in run
+    self._loop.run_until_complete(self.run_async())
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 674, in run_until_complete
+    self.run_forever()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 641, in run_forever
+    self._run_once()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1987, in _run_once
+    handle._run()
+  File "/usr/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1284, in start_server
+    await self._server.serve()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/asgi.py", line 198, in serve
+    await self._server.serve()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 90, in serve
+    await self._serve(sockets)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 105, in _serve
+    await self.startup(sockets=sockets)
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/server.py", line 192, in startup
+    sys.exit(STARTUP_FAILURE)
+SystemExit: 3
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-1' coro=<Agent.publish_manifest() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1077> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]>>
+Exception ignored in: <coroutine object Agent.publish_manifest at 0x75f6f66e8bf0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 1077, in publish_manifest
+    async with (
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1727, in __aexit__
+    await self.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1593, in close
+    await self._connector.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1083, in close
+    await super().close(abort_ssl=abort_ssl or self._ssl_shutdown_timeout == 0)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 497, in close
+    if not (waiters := self._close(abort_ssl=abort_ssl)):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1067, in _close
+    t.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+ERROR:asyncio:Unclosed client session
+client_session: <__main__._trust_proxy_env.<locals>._Session object at 0x75f6f66d1dc0>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-10' coro=<MailboxClient._check_mailbox_loop() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/mailbox.py:224> wait_for=<Future pending cb=[_chain_future.<locals>._call_check_cancel() at /usr/lib/python3.12/asyncio/futures.py:387, Task.task_wakeup()]>>
+Exception ignored in: <coroutine object MailboxClient._check_mailbox_loop at 0x75f6f67825c0>
+RuntimeError: coroutine ignored GeneratorExit
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-3' coro=<Agent._schedule_registration() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:860> wait_for=<Future pending cb=[shield.<locals>._outer_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:922, Task.task_wakeup()]>>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task pending name='Task-4' coro=<Dispenser.run() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/communication.py:85> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task cancelling name='Task-5' coro=<Agent._process_message_queue() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py:1502> wait_for=<Future cancelled>>
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 93, in almanac_api_post
+    async with session.post(
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 150, in register
+    success = await almanac_api_post(
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 90, in almanac_api_post
+    async with aiohttp.ClientSession() as session:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1727, in __aexit__
+    await self.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/client.py", line 1593, in close
+    await self._connector.close()
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1083, in close
+    await super().close(abort_ssl=abort_ssl or self._ssl_shutdown_timeout == 0)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 497, in close
+    if not (waiters := self._close(abort_ssl=abort_ssl)):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py", line 1067, in _close
+    t.cancel()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+    self._check_closed()
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1160, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 999, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 706, in format
+    s = self.formatMessage(record)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/logging.py", line 56, in formatMessage
+    recordcopy = copy(record)
+                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/copy.py", line 87, in copy
+    rv = reductor(4)
+         ^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/registration.py", line 163, in register
+    self._logger.warning(
+Message: 'Registration on Almanac API failed: Event loop is closed'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 860, in _schedule_registration
+    await self.register()
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/logging/__init__.py", line 1160, in emit
+    msg = self.format(record)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 999, in format
+    return fmt.format(record)
+           ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/logging/__init__.py", line 706, in format
+    s = self.formatMessage(record)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uvicorn/logging.py", line 56, in formatMessage
+    recordcopy = copy(record)
+                 ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/copy.py", line 87, in copy
+    rv = reductor(4)
+         ^^^^^^^^^^^
+ImportError: sys.meta_path is None, Python is likely shutting down
+Call stack:
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/agent.py", line 877, in _schedule_registration
+    self._logger.info("Stopping registration loop.")
+Message: 'Stopping registration loop.'
+Arguments: ()
+Exception ignored in: <coroutine object Dispenser.run at 0x75f6f66e99c0>
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/uagents/communication.py", line 85, in run
+  File "/usr/lib/python3.12/asyncio/queues.py", line 160, in get
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 795, in call_soon
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 541, in _check_closed
+RuntimeError: Event loop is closed
+ERROR:asyncio:Task was destroyed but it is pending!
+task: <Task cancelling name='Task-13' coro=<TCPConnector._resolve_host_with_throttle() running at /home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/.venv-live/lib/python3.12/site-packages/aiohttp/connector.py:1233> wait_for=<Future cancelled> cb=[set.discard(), shield.<locals>._inner_done_callback() at /usr/lib/python3.12/asyncio/tasks.py:905]>
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 08:04:00.559422    2273 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 09:22:11.160646    1727 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 10:03:32.724799    1744 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 11:22:13.381973    1737 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 12:04:41.341041    1845 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 14:03:34.784205    1739 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 16:03:36.509716    1732 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 16:17:59.061145    1752 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 17:21:28.093864    1787 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host agentverse.ai:443 ssl:default [None]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 17:28:20.704298    1768 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host agentverse.ai:443 ssl:default [None]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 17:37:06.513138    1811 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 18:03:39.448265    1781 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 18:28:08.093059    1747 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 20:03:36.999715    1759 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0), [Errno 111] Connect call failed ('198.19.0.1', 3128)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 21:22:21.486662    1756 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1220 22:03:28.601623    1698 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0), [Errno 111] Connect call failed ('198.19.0.1', 3128)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1221 00:03:41.691761    1728 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: === 
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
+WARNING:  [bounty-radar]: Failed to connect to mailbox server: Cannot connect to host hatch-egress-proxy:3128 ssl:default [Multiple exceptions: [Errno 111] Connect call failed ('198.19.0.1', 3128), [Errno 111] Connect call failed ('fd8b:4f84:7d32:99::1', 3128, 0, 0)]
+/home/hatch/workspace/goals/merry-shipmas-fetch-ai-hackathon-entry/project/bounty_radar/agent.py:156: DeprecationWarning: Inheritance class _Session from ClientSession is discouraged
+  class _Session(orig):
+E1221 01:58:33.371257    1748 http_connect_client_handshaker.cc:114] HTTP proxy handshake with ipv6:%5Bfd8b:4f84:7d32:99::1%5D:3128 failed: UNKNOWN: Expected 'H'
+=== Source Location Trace: ===
+src/core/util/status_helper.cc:68
+
+Starting bounty-radar
+Agentverse address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+Profile: https://agentverse.ai/agents/details/agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt/profile
+INFO:     [bounty-radar]: Starting agent with address: agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Agent inspector available at https://agentverse.ai/inspect/?uri=http%3A//127.0.0.1%3A8001&address=agent1qdrffaqwha6eqtqw7zanus3fflf9x8rttepf8z23ftkcfyrf8x07ghn9nmt
+INFO:     [bounty-radar]: Starting server on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     [bounty-radar]: Starting mailbox client for https://agentverse.ai
+INFO:     [bounty-radar]: Manifest published successfully: AgentChatProtocol
+INFO:     [bounty-radar]: Agent registration status updated to active
+INFO:     [uagents.registration]: Registration on Almanac API successful
+WARNING:  [uagents.registration]: I do not have enough funds to register on Almanac contract
+WARNING:  [uagents.registration]: To enable contract registration, send funds to wallet address: fetch1nm873mynq4qdnhchvdqsfrymh6te22qa7x4n46
+WARNING:  [uagents.registration]: To register on testnet Almanac contract, create agent with 'Agent(..., network="testnet")'
